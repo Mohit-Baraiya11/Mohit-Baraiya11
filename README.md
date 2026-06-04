@@ -1,16 +1,27 @@
-## Hi there 👋
+# Mohit Baraiya
 
-<!--
-**Mohit-Baraiya11/Mohit-Baraiya11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer • Building production AI systems • BE AI & Data Science @ GEC Rajkot
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Build
+
+**[SourceMind AI](https://mohit-baraiya11.github.io/SourceMindAI-Frontend/)** — Hybrid RAG document intelligence chatbot. PDF + YouTube transcript ingestion, dense + sparse retrieval via Pinecone, LangChain semantic chunking, Groq LLaMA 3.1. Live in production.
+
+**[Blueprint Agent](https://mohit-baraiya11.github.io/blueprint-agent/)** — Describe a project in plain English. 8 specialized AI agents validate it, design architecture, recommend stack, and generate a full build plan.
+
+**[Code Review Agent](https://github.com/Mohit-Baraiya11/code-review-agent)** — Multi-agent system using LangGraph. Parallel agents for bug detection, security, and code quality. GitHub API integration + Groq inference.
+
+---
+
+## Stack
+
+**ML/AI:** Python, LangChain, LangGraph, HuggingFace, Groq, Pinecone, FAISS  
+**Backend:** FastAPI, Supabase, REST APIs  
+**Tools:** Git, Render, GitHub Pages
+
+---
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) • [Email](mailto:mbaraiya119@gmail.com)
