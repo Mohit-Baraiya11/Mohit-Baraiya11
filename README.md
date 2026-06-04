@@ -24,4 +24,4 @@ AI/ML Engineer • Building production AI systems • BE AI & Data Science @ GEC
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) • [Email](mailto:mbaraiya119@gmail.com)
+[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) • [Email](mbaraiya119@gmail.com)
