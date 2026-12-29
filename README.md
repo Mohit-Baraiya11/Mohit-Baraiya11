@@ -1,38 +1,30 @@
 # Mohit Baraiya
 
-**AI/ML Engineer** focused on LLM applications, RAG systems and agentic pipelines
+**AI/ML Engineer** focused on LLM applications and RAG systems
 B.E. AI & Data Science @ Government Engineering College, Rajkot
 
 ---
 
 ## 🚀 Featured Projects
 
-### [Blueprint Agent](https://mohit-baraiya11.github.io/Blueprint-agent/) · [Code](https://github.com/Mohit-Baraiya11/Blueprint-agent)
-Turns a project idea written in plain English into a PDF build blueprint: validation, architecture, tech stack and build plan.
+### [HybridRAG](https://hybridrag-pearl.vercel.app/): PDF Q&A with page citations
+Upload PDFs and get answers grounded in retrieved passages, with the source page numbers.
 
-- 8-node LangGraph pipeline with conditional routing
-- Human-in-the-loop review using `interrupt()` and `Command(resume=)`
-- Tavily tool calling, SQLite checkpointing and PDF generation with fpdf2
+- Pinecone dense + BM25 sparse search, cross-encoder reranking and parent-child chunking
+- Separate vectors, BM25 and chunk stores for each chat session
+- FastAPI backend with Supabase Auth (JWT via JWKS, ES256)
+- Cut mean response latency from ~7–10s to ~3.5s
 
-`LangGraph` `FastAPI` `Tavily` `SQLite` `Render`
+`Python` `FastAPI` `Pinecone` `BM25` `Groq` `Supabase` `Vercel`
 
-### [GraphAgenticRAG](https://github.com/Mohit-Baraiya11/GraphAgenticRAG) *(in progress)*
-Chat with your PDFs using hybrid retrieval, with secure per-user sessions.
+### [PrepLens AI](https://preplens-ai-mohitb.vercel.app): AI mock interview platform
+Practice interviews with questions based on your own resume, by voice or text, with a live avatar.
 
-- Dense (Pinecone) + sparse (BM25) search with parent-child chunking
-- Supabase Auth (JWT, ES256), session isolation and SSE streaming
-- Cut mean response latency from ~7–10s to ~3.5s by simplifying to retrieve + a single LLM call
+- Role-specific questions using LangChain and Groq, with a Beyond Presence avatar
+- Pydantic-validated LLM scoring with transcript evidence, skill-gap analysis and study plans
+- Covers 6 target roles and 4 experience levels
 
-`FastAPI` `Pinecone` `BM25` `Groq` `Supabase` `Docker`
-
-### [SourceMind AI](https://mohit-baraiya11.github.io/SourceMindAI-Frontend/)
-A deployed document chatbot that answers questions from PDFs and YouTube transcripts.
-
-- Hybrid search with HuggingFace embeddings and BM25 on Pinecone
-- Semantic parent-child chunking with LangChain
-- Persistent sessions with Supabase and in-memory PDF processing
-
-`LangChain` `Pinecone` `Groq LLaMA 3.1` `FastAPI` `Supabase`
+`FastAPI` `LangChain` `Groq` `React` `Neon PostgreSQL` `Render`
 
 ---
 
@@ -40,13 +32,13 @@ A deployed document chatbot that answers questions from PDFs and YouTube transcr
 
 | Area | Technologies |
 |---|---|
-| **Languages** | Python, Java, Dart |
-| **GenAI / LLM** | RAG, hybrid search, agentic pipelines, LangChain, LangGraph, HuggingFace, Groq |
-| **ML / DL** | scikit-learn, PyTorch, Transformers, NLP |
-| **Vector Search** | Pinecone, FAISS, BM25 |
-| **Backend** | FastAPI, REST APIs, Supabase, SSE |
-| **Mobile** | Flutter |
-| **Tools** | Git, Docker, Render, GitHub Pages |
+| **Languages** | Python, SQL |
+| **Generative AI** | RAG, Hybrid RAG, Graph RAG, Agentic AI (LangGraph, HITL, tool calling), LoRA / QLoRA fine-tuning |
+| **LLM Tools** | LangChain, Pinecone, HuggingFace Embeddings, SemanticChunker, Groq API (LLaMA 3) |
+| **Machine Learning** | Preprocessing, EDA, linear and logistic regression, decision trees, random forest, K-Means, ensembles |
+| **Deep Learning** | ANN, CNN, RNN, LSTM, GRU, Transformers, Keras, TensorFlow |
+| **Backend & Data** | FastAPI, Supabase (PostgreSQL, Auth), Pinecone |
+| **Tools** | Git, Docker, Render, GitHub Pages, VS Code, Jupyter |
 
 ---
 
@@ -54,13 +46,16 @@ A deployed document chatbot that answers questions from PDFs and YouTube transcr
 
 **Flutter Developer Intern**, Fuerte Developers *(Jan – Jun 2025)*
 
+- Built Aapka Vyapar, a cross-platform app for shopkeepers to manage sales, stock, purchases and customers
+- Integrated Firebase Auth, Firestore, push notifications, APIs and state management
+
 ## 🎓 Education
 
-- **B.E. in AI & Data Science**, Government Engineering College, Rajkot *(5th semester)*
+- **B.E. in AI & Data Science**, Government Engineering College, Rajkot *(2025 – Present)*
 - **Diploma in Computer Science & Engineering**, R.K. University *(SGPA: 8.90)*
 
 ---
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) · [Email](mailto:mbaraiya119@gmail.com) · [GitHub](https://github.com/Mohit-Baraiya11)
+[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) · [Email](mailto:mohitbaraiya761@gmail.com) · [GitHub](https://github.com/Mohit-Baraiya11)
