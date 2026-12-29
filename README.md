@@ -1,27 +1,66 @@
 # Mohit Baraiya
 
-AI/ML Engineer • Building production AI systems • BE AI & Data Science @ GEC Rajkot
+**AI/ML Engineer** focused on LLM applications, RAG systems and agentic pipelines
+B.E. AI & Data Science @ Government Engineering College, Rajkot
 
 ---
 
-## What I Build
+## 🚀 Featured Projects
 
-**[SourceMind AI](https://mohit-baraiya11.github.io/SourceMindAI-Frontend/)** — Hybrid RAG document intelligence chatbot. PDF + YouTube transcript ingestion, dense + sparse retrieval via Pinecone, LangChain semantic chunking, Groq LLaMA 3.1. Live in production.
+### [Blueprint Agent](https://mohit-baraiya11.github.io/Blueprint-agent/) · [Code](https://github.com/Mohit-Baraiya11/Blueprint-agent)
+Turns a project idea written in plain English into a PDF build blueprint: validation, architecture, tech stack and build plan.
 
-**[Blueprint Agent](https://mohit-baraiya11.github.io/blueprint-agent/)** — Describe a project in plain English. 8 specialized AI agents validate it, design architecture, recommend stack, and generate a full build plan.
+- 8-node LangGraph pipeline with conditional routing
+- Human-in-the-loop review using `interrupt()` and `Command(resume=)`
+- Tavily tool calling, SQLite checkpointing and PDF generation with fpdf2
 
-**[Code Review Agent](https://github.com/Mohit-Baraiya11/code-review-agent)** — Multi-agent system using LangGraph. Parallel agents for bug detection, security, and code quality. GitHub API integration + Groq inference.
+`LangGraph` `FastAPI` `Tavily` `SQLite` `Render`
+
+### [GraphAgenticRAG](https://github.com/Mohit-Baraiya11/GraphAgenticRAG) *(in progress)*
+Chat with your PDFs using hybrid retrieval, with secure per-user sessions.
+
+- Dense (Pinecone) + sparse (BM25) search with parent-child chunking
+- Supabase Auth (JWT, ES256), session isolation and SSE streaming
+- Cut mean response latency from ~7–10s to ~3.5s by simplifying to retrieve + a single LLM call
+
+`FastAPI` `Pinecone` `BM25` `Groq` `Supabase` `Docker`
+
+### [SourceMind AI](https://mohit-baraiya11.github.io/SourceMindAI-Frontend/)
+A deployed document chatbot that answers questions from PDFs and YouTube transcripts.
+
+- Hybrid search with HuggingFace embeddings and BM25 on Pinecone
+- Semantic parent-child chunking with LangChain
+- Persistent sessions with Supabase and in-memory PDF processing
+
+`LangChain` `Pinecone` `Groq LLaMA 3.1` `FastAPI` `Supabase`
 
 ---
 
-## Stack
+## 🛠️ Skills
 
-**ML/AI:** Python, LangChain, LangGraph, HuggingFace, Groq, Pinecone, FAISS  
-**Backend:** FastAPI, Supabase, REST APIs  
-**Tools:** Git, Render, GitHub Pages
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, Java, Dart |
+| **GenAI / LLM** | RAG, hybrid search, agentic pipelines, LangChain, LangGraph, HuggingFace, Groq |
+| **ML / DL** | scikit-learn, PyTorch, Transformers, NLP |
+| **Vector Search** | Pinecone, FAISS, BM25 |
+| **Backend** | FastAPI, REST APIs, Supabase, SSE |
+| **Mobile** | Flutter |
+| **Tools** | Git, Docker, Render, GitHub Pages |
 
 ---
 
-## Connect
+## 💼 Experience
 
-[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) • mbaraiya119@gmail.com
+**Flutter Developer Intern**, Fuerte Developers *(Jan – Jun 2025)*
+
+## 🎓 Education
+
+- **B.E. in AI & Data Science**, Government Engineering College, Rajkot *(5th semester)*
+- **Diploma in Computer Science & Engineering**, R.K. University *(SGPA: 8.90)*
+
+---
+
+## 📫 Connect
+
+[LinkedIn](https://linkedin.com/in/mohit-baraiya-a929242a7) · [Email](mailto:mbaraiya119@gmail.com) · [GitHub](https://github.com/Mohit-Baraiya11)
